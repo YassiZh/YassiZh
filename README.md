@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="middle" width="34%">
-      <img src="spike_pixels.png" alt="x0Spike avatar" width="100%">
+      <img src="spike_ascii.png" alt="x0Spike avatar" width="100%">
     </td>
     <td valign="middle" width="66%">
       <picture>
